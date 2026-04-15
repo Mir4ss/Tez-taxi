@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "910145411364",
+    "project_id": "teztaxi-2b2d6",
+    "storage_bucket": "teztaxi-2b2d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:910145411364:android:0a1282decb0ed3c5dcbbb1",
+        "android_client_info": {
+          "package_name": "com.example.teztaxi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "910145411364-t51t7hlk6dtgi9eno7beelmo7o7q91jp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.teztaxi",
+            "certificate_hash": "d4016ed622ca51c38136888f513c7483bc786d5c"
+          }
+        },
+        {
+          "client_id": "910145411364-a4gl93hbj04ceqdocco3u6fnvhhlqh0m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8eig38GryUIk0vs0Ul1Y1DeHsRd6JD18"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "910145411364-a4gl93hbj04ceqdocco3u6fnvhhlqh0m.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
